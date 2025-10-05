@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#002244" />
+      <stop offset="1" stop-color="#0066cc" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="20" fill="url(#g)" />
+  <g transform="translate(120,120)" fill="#fff" text-anchor="middle">
+    <circle r="56" fill-opacity="0.12" />
+    <text x="0" y="-6" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">R</text>
+    <text x="0" y="28" font-family="Arial, Helvetica, sans-serif" font-size="12">Handball</text>
+  </g>
+</svg>

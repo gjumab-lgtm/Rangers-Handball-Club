@@ -1,11 +1,11 @@
-# Rangers Handball Cluc
+# Rangers Handball Club
 
 Minimal Vite + React + TypeScript starter.
 
 Try it:
 
 ```powershell
-cd rangers-handball-cluc
+cd rangers-handball-club
 npm install
 npm run dev
 ```
