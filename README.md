@@ -9,3 +9,4 @@ cd rangers-handball-club
 npm install
 npm run dev
 ```
+# Rangers-Handball-Club
